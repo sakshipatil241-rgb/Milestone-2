@@ -1,23 +1,49 @@
-# LangChain Core
+# ==============================
+# Core LangChain Framework
+# ==============================
 langchain
 langchain-core
-langchain_community
-
-#Groq
+langchain-community
+langchain-huggingface
 langchain-groq
 
+# ==============================
+# Embeddings & Transformers
+# ==============================
+sentence-transformers
+transformers
+torch
+
+# ==============================
+# Vector Database
+# ==============================
+chromadb
+
+# ==============================
 # Environment Variable Management
+# ==============================
 python-dotenv
 
-#streamlit
+# ==============================
+# Frontend (Chat UI)
+# ==============================
 streamlit
 
+# ==============================
+# Document Loading & Processing
+# ==============================
 pypdf
 pymupdf
 unstructured
-pdfminer.six 
-unstructured_pytesseract 
-unstructured_inference
+pdf2image
+pdfminer.six
+unstructured[pdf]
+unstructured-inference
+unstructured-pytesseract
 
-langchain-huggingface 
-sentence-transformers
+# ==============================
+# Utility Libraries
+# ==============================
+tqdm
+numpy
+pandas
